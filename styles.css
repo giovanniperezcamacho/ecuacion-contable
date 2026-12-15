@@ -134,7 +134,8 @@ summary { cursor: pointer; color: #1f4e79; text-decoration: underline; padding: 
 .casillas { list-style: none; padding-left: 0; }
 .casillas li { padding-left: 1.5rem; text-indent: -1.5rem; margin-bottom: .25rem; }
 
-.giscus { max-width: 44rem; margin: 1rem 0; }
+.padlet { max-width: 44rem; margin: 1rem 0; }
+.padlet iframe { display: block; width: 100%; height: 36rem; border: 1px solid #6b7280; }
 
 footer {
   border-top: 1px solid #6b7280;
