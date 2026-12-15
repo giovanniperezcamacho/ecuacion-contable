@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interacción · La ecuación contable en 4 pasos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>La ecuación contable en 4 pasos</h1>
+  <nav aria-label="Partes del módulo">
+    <ul>
+      <li><a href="index.html">1. Introducción</a></li>
+      <li><a href="contenido.html">2. Contenido</a></li>
+      <li><a href="interaccion.html" aria-current="page">3. Interacción</a></li>
+      <li><a href="evaluacion.html">4. Evaluación</a></li>
+      <li><a href="cierre.html">5. Cierre</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+<section id="interaccion" aria-labelledby="h-interaccion">
+  <h2 id="h-interaccion">3. Interacción</h2>
+
+  <h3>Actividad: Detective de errores</h3>
+
+  <h4>Para qué</h4>
+  <p>Practicas los objetivos 1 y 2 (clasificar las partidas y calcular los totales) antes de la tarea. Esta vez no sigues un modelo: decides tú dónde está el error y por qué.</p>
+
+  <h4 id="h-haces">Qué haces</h4>
+  <p>Alex, un estudiante de décimo grado, llenó esta tabla del negocio de pinchos. Tiene tres errores.</p>
+  <p>Cada transacción empieza del mismo saldo inicial:<br>
+    Efectivo $900 + Equipo $600 = Cuentas por pagar $500 + Capital $1,000<br>
+    Activos $1,500 = Pasivos $500 + Capital $1,000</p>
+
+  <div class="tabla" role="group" aria-labelledby="h-haces" tabindex="0">
+    <table class="t-alex">
+      <thead>
+        <tr><th scope="col">#</th><th scope="col">Transacción</th><th scope="col">Lo que Alex anotó que cambia</th><th scope="col">Activos</th><th scope="col">Pasivos</th><th scope="col">Capital</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">1</th><td>Compra servilletas y platos por $60 en efectivo</td><td>El efectivo baja $60</td><td>$1,440</td><td>$500</td><td>$1,000</td></tr>
+        <tr><th scope="row">2</th><td>Compra un toldo de $300 a crédito</td><td>El equipo sube $300 y el capital sube $300</td><td>$1,800</td><td>$500</td><td>$1,300</td></tr>
+        <tr><th scope="row">3</th><td>El dueño invierte $200 más en efectivo</td><td>El efectivo sube $200 y el capital sube $200</td><td>$1,700</td><td>$500</td><td>$1,200</td></tr>
+        <tr><th scope="row">4</th><td>Paga $150 de lo que debe</td><td>El efectivo baja $150 y las cuentas por pagar suben $150</td><td>$1,350</td><td>$650</td><td>$1,000</td></tr>
+        <tr><th scope="row">5</th><td>Pide prestados $250 al banco</td><td>El efectivo sube $250 y el préstamo por pagar sube $250</td><td>$1,750</td><td>$750</td><td>$1,000</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <ol>
+    <li>Revisa cada fila con los cuatro pasos: Detecta, Clasifica, Ajusta, Cuadra.</li>
+    <li>Cuando encuentres un error, anota el número de la fila y en qué paso falló Alex.</li>
+    <li>Escribe los totales correctos de esa fila.</li>
+    <li>Explícale a Alex el error en una oración, con tus palabras.</li>
+    <li>Compara tus respuestas con la clave.</li>
+  </ol>
+
+  <h4>Qué produces</h4>
+  <p>Tres líneas, una por error: fila, paso, totales correctos y tu oración para Alex. Lo haces en tu libreta o en un papel. No se entrega.</p>
+
+  <h4>Dónde y cuándo</h4>
+  <p>Aquí, en el módulo, después de la página de texto y antes del foro. Hazla el martes 12 de enero, antes de escribir en el foro.</p>
+
+  <h4>Cómo sabes que va bien</h4>
+  <p>Abre la clave cuando termines, no antes. Si encontraste los tres errores y el paso de cada uno, estás listo para el foro y la tarea. Si se te escapó uno, vuelve a ver en el video la parte de ese paso.</p>
+
+  <h4>Cuánto toma</h4>
+  <p>25 minutos.</p>
+
+  <h4>Si te atascas</h4>
+  <p>Empieza por el paso Cuadra: en dos de las filas, los dos lados no dan lo mismo. Si sigues sin verlo, pregunta en el foro (sin poner la respuesta) o escribe a <a href="mailto:giovanni.perez6@upr.edu">giovanni.perez6@upr.edu</a>.</p>
+
+  <h4 id="h-clave">Clave</h4>
+  <details>
+    <summary>Ver la clave</summary>
+    <div class="tabla" role="group" aria-labelledby="h-clave" tabindex="0">
+      <table class="t-clave">
+        <thead>
+          <tr><th scope="col">Fila</th><th scope="col">Paso en que falló</th><th scope="col">Totales correctos</th><th scope="col">Por qué</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">1</th><td>Detecta</td><td>$1,500 = $500 + $1,000</td><td>Cambian dos cosas: baja el efectivo y suben los suministros. El total de activos no cambia.</td></tr>
+          <tr><th scope="row">2</th><td>Clasifica</td><td>$1,800 = $800 + $1,000</td><td>Comprar a crédito es una deuda, así que sube el pasivo, no el capital. La fila cuadraba, pero cuadrar no basta si la clasificación está mal.</td></tr>
+          <tr><th scope="row">4</th><td>Ajusta</td><td>$1,350 = $350 + $1,000</td><td>Al pagar una deuda, la deuda baja, no sube. Si Alex hubiera hecho el paso Cuadra, habría visto que $1,350 no es igual a $1,650.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Las filas 3 y 5 están bien.</p>
+  </details>
+
+  <h3>Consigna del foro: ¿La nevera es del negocio?</h3>
+
+  <h4>El contexto</h4>
+  <p>Lo que es del dueño no es del negocio, aunque el dueño sea una sola persona. Esta semana, el dueño del negocio de pinchos usó $350 del efectivo del negocio para comprar una nevera para su casa.</p>
+
+  <h4>La tarea</h4>
+  <p>Decide si la nevera es un activo del negocio y justifica tu decisión.</p>
+
+  <h4>El producto</h4>
+  <p>Escoge uno:</p>
+  <ul>
+    <li>un texto de 80 a 120 palabras, o</li>
+    <li>un video de 1 minuto. Puedes grabar solo tu voz mientras muestras tu hoja; no hace falta que salgas tú. Súbelo como No listado y pega el enlace.</li>
+  </ul>
+
+  <h4>La evidencia</h4>
+  <p>Usa por lo menos una idea de la página de texto o del video (di el minuto). Explica qué pasa con la ecuación usando los cuatro pasos.</p>
+
+  <h4>Las respuestas</h4>
+  <p>Contesta a un compañero. Tu respuesta tiene que hacer avanzar la discusión: hazle una pregunta, añade evidencia que él no usó o, si no estás de acuerdo, explica por qué con argumentos. «Estoy de acuerdo» o «buen trabajo» no cuenta como respuesta.</p>
+
+  <h4>Las fechas</h4>
+  <ul>
+    <li>Aportación inicial: miércoles 13 de enero de 2027, 11:59 p.m.</li>
+    <li>Respuesta a un compañero: jueves 14 de enero de 2027, 11:59 p.m.</li>
+  </ul>
+
+  <h4 id="h-criterio">El criterio (10 puntos)</h4>
+  <div class="tabla" role="group" aria-labelledby="h-criterio" tabindex="0">
+    <table class="t-foro">
+      <thead>
+        <tr><th scope="col">Criterio</th><th scope="col">Completo</th><th scope="col">Parcial</th><th scope="col">No está</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Decisión justificada (4)</th><td>4 · Dice si la nevera es o no un activo del negocio y da una razón.</td><td>2 · Da la decisión sin razón, o la razón no tiene que ver con la decisión.</td><td>0 · No toma una decisión.</td></tr>
+        <tr><th scope="row">Evidencia del contenido (3)</th><td>3 · Usa una idea de la página o del video y explica qué pasa con la ecuación con los cuatro pasos.</td><td>2 · Usa una idea del contenido, pero no explica qué pasa con la ecuación.</td><td>0 · No usa el contenido.</td></tr>
+        <tr><th scope="row">Respuesta a un compañero (3)</th><td>3 · Pregunta, añade evidencia o discrepa con un argumento.</td><td>2 · Responde, pero solo repite lo que dijo el compañero.</td><td>0 · No responde, o solo dice «de acuerdo».</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h4>Dónde</h4>
+  <p>En los comentarios de esta sección, al final de la página.</p>
+
+  <!-- TODO: el texto dice "En los comentarios de esta sección, al final de la página", pero el foro es ahora el muro de Padlet. Falta la oración nueva. -->
+  <!-- TODO: subir el video como "No listado" requiere una cuenta de YouTube. -->
+  <div class="padlet">
+    <iframe src="https://padlet.com/embed/s026eciwmr56kp6gx6h2" title="Foro: ¿La nevera es del negocio?" allow="camera; microphone; clipboard-write" loading="lazy"></iframe>
+  </div>
+  <p><a href="https://padlet.com/giovanniperezcamacho7777/la-nevera-es-del-negocio-s026eciwmr56kp6gx6h2">Abrir el muro «¿La nevera es del negocio?» en Padlet</a></p>
+
+  <h3>Plan de presencia</h3>
+  <p>El lunes 11 de enero abro el foro con un anuncio que presenta el caso de la nevera y recuerda las fechas. El martes 12 y el jueves 14 entro a contestar dudas, a pedir evidencia a quien dio una decisión sin razón y a conectar a los estudiantes que llegaron a conclusiones distintas. El viernes 15 cierro con una síntesis: las ideas que más se repitieron, la respuesta del caso con su razón, y la fecha en que devuelvo la tarea corregida: el miércoles 20 de enero.</p>
+</section>
+
+</main>
+
+<footer>
+  <p>Giovanni Pérez Camacho</p>
+  <p>EDPE 3077, Macrotarea 2</p>
+  <p>Las fechas del módulo son ficticias</p>
+</footer>
+
+</body>
+</html>
