@@ -138,6 +138,22 @@ summary { cursor: pointer; color: #216b56; text-decoration: underline; padding: 
 .padlet { max-width: 44rem; margin: 1rem 0; }
 .padlet iframe { display: block; width: 100%; height: 36rem; border: 1px solid #6b7280; }
 
+.paginas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .75rem;
+  margin-top: 2.5rem;
+}
+.paginas a {
+  display: inline-block;
+  padding: .625rem .875rem;
+  border: 2px solid #216b56;
+  border-radius: .5rem;
+  background: #ffffff;
+}
+.paginas .siguiente { margin-left: auto; }
+
 footer {
   border-top: 1px solid #6b7280;
   margin-top: 3rem;
