@@ -1,5 +1,5 @@
-/* Colores: texto #1f2328, acento #1f4e79, fondo #fcfcfa, blanco #ffffff,
-   franja #e8eef5, texto secundario #4a5058 */
+/* Colores: texto #1f2328, acento #216b56, fondo #fcfcfa, blanco #ffffff,
+   franja #e6f0ec, texto secundario #4a5058 */
 
 *, *::before, *::after { box-sizing: border-box; }
 
@@ -27,8 +27,8 @@ h1, h2, h3, h4, h5 { line-height: 1.25; }
 h1 { font-size: 1.75rem; margin: 1.25rem 0 .75rem; }
 h2 {
   font-size: 1.5rem;
-  color: #1f4e79;
-  border-top: 3px solid #1f4e79;
+  color: #216b56;
+  border-top: 3px solid #216b56;
   padding-top: 1rem;
   margin: 2.5rem 0 1rem;
 }
@@ -36,9 +36,9 @@ h3 { font-size: 1.3rem; margin: 2rem 0 .75rem; }
 h4 { font-size: 1.125rem; margin: 1.5rem 0 .5rem; }
 h5 { font-size: 1.0625rem; margin: 1.25rem 0 .5rem; }
 
-a { color: #1f4e79; text-decoration: underline; overflow-wrap: anywhere; }
+a { color: #216b56; text-decoration: underline; overflow-wrap: anywhere; }
 a:focus-visible, summary:focus-visible, .tabla:focus-visible {
-  outline: 3px solid #1f4e79;
+  outline: 3px solid #216b56;
   outline-offset: 2px;
 }
 
@@ -84,7 +84,7 @@ nav a { display: inline-block; padding: .25rem 0; }
   display: flex;
   gap: .75rem;
   align-items: flex-start;
-  border: 2px solid #1f4e79;
+  border: 2px solid #216b56;
   border-radius: .5rem;
   padding: .875rem;
   background: #ffffff;
@@ -96,7 +96,7 @@ nav a { display: inline-block; padding: .25rem 0; }
   width: 2.25rem;
   height: 2.25rem;
   border-radius: 50%;
-  background: #1f4e79;
+  background: #216b56;
   color: #ffffff;
   font-weight: 700;
   display: flex;
@@ -121,7 +121,7 @@ th, td {
   text-align: left;
   vertical-align: top;
 }
-thead th { background: #e8eef5; }
+thead th { background: #e6f0ec; }
 .total td { font-weight: 700; }
 .t-secuencia { min-width: 32rem; }
 .t-alex { min-width: 46rem; }
@@ -129,7 +129,7 @@ thead th { background: #e8eef5; }
 .t-foro { min-width: 40rem; }
 .t-rubrica { min-width: 52rem; }
 
-summary { cursor: pointer; color: #1f4e79; text-decoration: underline; padding: .25rem 0; }
+summary { cursor: pointer; color: #216b56; text-decoration: underline; padding: .25rem 0; }
 
 .casillas { list-style: none; padding-left: 0; }
 .casillas li { padding-left: 1.5rem; text-indent: -1.5rem; margin-bottom: .25rem; }
